@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIGHT-SE Archive Slideshow // Postcards From My Jungle</title>
+  <link rel="stylesheet" href="./static/css/style.css" />
+</head>
+<body>
+  <div class="crt-overlay" aria-hidden="true"></div>
+  <main class="terminal">
+    <header class="report-head">
+      <p class="boot-line">BOOT SEQUENCE COMPLETE :: ACCESSING SECURE ARCHIVE</p>
+      <h1>LIGHT-SE LABORATORY REPORT: MYTHIC JUNGLE</h1>
+      <div class="meta-grid">
+        <span><b>FACILITY:</b> SITE-17</span>
+        <span><b>FILE:</b> LIGHT-SE-JUNGLE-A5</span>
+        <span><b>CLEARANCE:</b> LVL-3</span>
+      </div>
+      <p id="telemetry" class="telemetry">Telemetry: Initializing slideshow...</p>
+    </header>
+
+    <section class="panel slideshow-panel">
+      <div class="panel-head">
+        <h2>Visual Archive Slideshow</h2>
+        <div class="slide-controls">
+          <button id="prev-slide" class="btn" type="button">Prev</button>
+          <span id="slide-counter" class="mono">01 / 50</span>
+          <button id="next-slide" class="btn" type="button">Next</button>
+        </div>
+      </div>
+
+      <figure class="slide-frame">
+        <img id="slide-image" alt="archived image" />
+        <figcaption id="slide-caption" class="mono"></figcaption>
+      </figure>
+
+      <section class="assignment-panel">
+        <p id="assignment-meta" class="assignment-meta mono"></p>
+        <p id="assignment-prompt" class="assignment-prompt"></p>
+        <audio id="assignment-audio" controls preload="none"></audio>
+      </section>
+
+      <div class="thumb-strip-wrap">
+        <div id="thumb-strip" class="thumb-strip"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./static/js/script.js"></script>
+</body>
+</html>
